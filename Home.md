@@ -10,14 +10,25 @@ gitによるバージョン管理を行う
 
 
 ## cloud9
+https://c9.io/
+
 ローカル開発環境構築の手間を削減
 個々人による開発環境の分散を防ぐ
 ブラウザで動くので他人のPCでも開発できてしまう優れもの
 
+## Quiita
+http://qiita.com/
+
+開発の際に生じた問題点、解決策などを共有するためにテキストに起こしておく
 
 
-js2cofee
+## js2cofee
+http://js2.coffee/
 
-css2sass
+javascriptとcoffeescriptの変換を行う
 
+## css2sass
+https://css2sass.herokuapp.com/
+
+cssとscss, sassの変換を行う。
 
