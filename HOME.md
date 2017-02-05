@@ -2,6 +2,8 @@
 
 ログインパスワードとかはメンバーに聞いてね
 
+# 必須要素
+
 ## github
 https://github.com/S-G-P
 
